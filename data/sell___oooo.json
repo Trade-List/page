@@ -5,6 +5,271 @@
   "admins": [],
   "items": [
     {
+      "id": "mxovp8rbfkg3c",
+      "type": "give",
+      "image": "images/sell___oooo/mxovrgjhpnlp4.jpg",
+      "name": "オーロラアートコレクション Vo.2",
+      "works": [
+        "グノーシア"
+      ],
+      "chars": [
+        "夕里子"
+      ],
+      "kind": "カード",
+      "priority": "",
+      "price": "",
+      "qty": 1,
+      "method": "both",
+      "status": "open",
+      "wish": "",
+      "release": "2026-12-12",
+      "note": "アニメイト ウィンターフェア",
+      "hidden": false,
+      "created": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "mxovoiohrsvh4",
+      "type": "give",
+      "image": "images/sell___oooo/mxovrh4lfczug.jpg",
+      "name": "オーロラアートコレクション Vo.2",
+      "works": [
+        "グノーシア"
+      ],
+      "chars": [
+        "ユーリ",
+        "しげみち"
+      ],
+      "kind": "カード",
+      "priority": "",
+      "price": "",
+      "qty": 1,
+      "method": "both",
+      "status": "open",
+      "wish": "",
+      "release": "2026-12-12",
+      "note": "アニメイト ウィンターフェア",
+      "hidden": false,
+      "created": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "mxovo2rei9uej",
+      "type": "give",
+      "image": "images/sell___oooo/mxovrhid70r3a.jpg",
+      "name": "オーロラアートコレクション Vo.2",
+      "works": [
+        "グノーシア"
+      ],
+      "chars": [
+        "レムナン"
+      ],
+      "kind": "カード",
+      "priority": "",
+      "price": "",
+      "qty": 1,
+      "method": "both",
+      "status": "open",
+      "wish": "",
+      "release": "2026-12-12",
+      "note": "アニメイト ウィンターフェア",
+      "hidden": false,
+      "created": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "mxovncedun7w2",
+      "type": "give",
+      "image": "images/sell___oooo/mxovrhyi2dej5.jpg",
+      "name": "オーロラアートコレクション Vo.2",
+      "works": [
+        "グノーシア"
+      ],
+      "chars": [
+        "沙明"
+      ],
+      "kind": "カード",
+      "priority": "",
+      "price": "",
+      "qty": 2,
+      "method": "both",
+      "status": "open",
+      "wish": "",
+      "release": "2026-12-12",
+      "note": "アニメイト ウィンターフェア",
+      "hidden": false,
+      "created": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "mxovmlhjb0ttd",
+      "type": "give",
+      "image": "images/sell___oooo/mxovricr0xyeo.jpg",
+      "name": "オーロラアートコレクション Vo.2",
+      "works": [
+        "グノーシア"
+      ],
+      "chars": [
+        "ジナ"
+      ],
+      "kind": "カード",
+      "priority": "",
+      "price": "",
+      "qty": 1,
+      "method": "both",
+      "status": "open",
+      "wish": "",
+      "release": "2026-12-12",
+      "note": "アニメイト ウィンターフェア",
+      "hidden": false,
+      "created": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "mxovlwm64i1jw",
+      "type": "give",
+      "image": "images/sell___oooo/mxovripcik84r.jpg",
+      "name": "オーロラアートコレクション Vo.2",
+      "works": [
+        "グノーシア"
+      ],
+      "chars": [
+        "シピ"
+      ],
+      "kind": "カード",
+      "priority": "",
+      "price": "",
+      "qty": 1,
+      "method": "both",
+      "status": "open",
+      "wish": "",
+      "release": "2026-12-12",
+      "note": "アニメイト ウィンターフェア",
+      "hidden": false,
+      "created": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "mxovka75ag2zt",
+      "type": "give",
+      "image": "images/sell___oooo/mxovrj317n7tn.jpg",
+      "name": "オーロラアートコレクション Vo.2",
+      "works": [
+        "グノーシア"
+      ],
+      "chars": [
+        "沙明"
+      ],
+      "kind": "カード",
+      "priority": "",
+      "price": "",
+      "qty": 1,
+      "method": "both",
+      "status": "open",
+      "wish": "",
+      "release": "2026-12-12",
+      "note": "アニメイト ウィンターフェア\n白軍服",
+      "hidden": false,
+      "created": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "mxovjlv7nbytb",
+      "type": "give",
+      "image": "images/sell___oooo/mxovrjgllje9h.jpg",
+      "name": "オーロラアートコレクション Vo.2",
+      "works": [
+        "グノーシア"
+      ],
+      "chars": [
+        "レムナン"
+      ],
+      "kind": "カード",
+      "priority": "",
+      "price": "",
+      "qty": 2,
+      "method": "both",
+      "status": "open",
+      "wish": "",
+      "release": "2026-12-12",
+      "note": "アニメイト ウィンターフェア\n白軍服",
+      "hidden": false,
+      "created": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "mxovire27bmju",
+      "type": "give",
+      "image": "images/sell___oooo/mxovrjuttz0a3.jpg",
+      "name": "オーロラアートコレクション Vo.2",
+      "works": [
+        "グノーシア"
+      ],
+      "chars": [
+        "ラキオ"
+      ],
+      "kind": "カード",
+      "priority": "",
+      "price": "",
+      "qty": 1,
+      "method": "both",
+      "status": "open",
+      "wish": "",
+      "release": "2026-12-12",
+      "note": "アニメイト ウィンターフェア\n白軍服",
+      "hidden": false,
+      "created": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "mxovi0i32xi08",
+      "type": "give",
+      "image": "images/sell___oooo/mxovrk90l5e5d.jpg",
+      "name": "オーロラアートコレクション Vo.2",
+      "works": [
+        "グノーシア"
+      ],
+      "chars": [
+        "セツ"
+      ],
+      "kind": "カード",
+      "priority": "",
+      "price": "",
+      "qty": 2,
+      "method": "both",
+      "status": "open",
+      "wish": "",
+      "release": "2026-12-12",
+      "note": "アニメイト ウィンターフェア\n白軍服",
+      "hidden": false,
+      "created": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "mxovhv7c1l7nn",
+      "type": "give",
+      "image": "images/sell___oooo/mxovrkyljwpch.jpg",
+      "name": "オーロラアートコレクション Vo.2",
+      "works": [
+        "グノーシア"
+      ],
+      "chars": [
+        "ユーリ"
+      ],
+      "kind": "カード",
+      "priority": "",
+      "price": "",
+      "qty": 1,
+      "method": "both",
+      "status": "open",
+      "wish": "",
+      "release": "2026-12-12",
+      "note": "アニメイト ウィンターフェア\n白軍服",
+      "hidden": false,
+      "created": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
       "id": "mwtcu0oxl20fy",
       "type": "want",
       "image": "images/sell___oooo/mwtcv3oqvrhdf.jpg",
@@ -4330,5 +4595,5 @@
       "updated": "2026-11-23"
     }
   ],
-  "updated": "2026-12-05"
+  "updated": "2026-12-16"
 }
