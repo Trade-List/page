@@ -5,6 +5,54 @@
   "admins": [],
   "items": [
     {
+      "id": "mxovxzhqszh0a",
+      "type": "give",
+      "image": "images/sell___oooo/mxovy5rhnx5oo.jpg",
+      "name": "証明写真館",
+      "works": [
+        "グノーシア"
+      ],
+      "chars": [
+        "ラキオ"
+      ],
+      "kind": "カード",
+      "priority": "",
+      "price": "",
+      "qty": 1,
+      "method": "both",
+      "status": "open",
+      "wish": "",
+      "release": "2026-08-15",
+      "note": "",
+      "hidden": false,
+      "created": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "mxovv4q486wr8",
+      "type": "give",
+      "image": "images/sell___oooo/mxovy65pv7dd3.jpg",
+      "name": "きゃらきゃっちゃ〜 Vol.1",
+      "works": [
+        "グノーシア"
+      ],
+      "chars": [
+        "オトメ"
+      ],
+      "kind": "アクリルスタンド",
+      "priority": "",
+      "price": 500,
+      "qty": 1,
+      "method": "both",
+      "status": "open",
+      "wish": "",
+      "release": "2026-04-01",
+      "note": "",
+      "hidden": false,
+      "created": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
       "id": "mxovp8rbfkg3c",
       "type": "give",
       "image": "images/sell___oooo/mxovrgjhpnlp4.jpg",
