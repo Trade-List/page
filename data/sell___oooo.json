@@ -5,6 +5,31 @@
   "admins": [],
   "items": [
     {
+      "id": "mxovyftuqudaz",
+      "type": "want",
+      "image": "images/sell___oooo/mxovzxricidy8.jpg",
+      "name": "オーロラアートコレクション Vo.2",
+      "works": [
+        "グノーシア"
+      ],
+      "chars": [
+        "ジョナス",
+        "ステラ"
+      ],
+      "kind": "カード",
+      "priority": "★★☆",
+      "price": 250,
+      "qty": 1,
+      "method": "both",
+      "status": "open",
+      "wish": "",
+      "release": "2026-12-12",
+      "note": "アニメイト ウィンターフェア",
+      "hidden": false,
+      "created": "2026-12-16",
+      "updated": "2026-12-16"
+    },
+    {
       "id": "mxovxzhqszh0a",
       "type": "give",
       "image": "images/sell___oooo/mxovy5rhnx5oo.jpg",
