@@ -140,7 +140,7 @@
       "kind": "カード",
       "priority": "",
       "price": "",
-      "qty": 1,
+      "qty": 0,
       "method": "both",
       "status": "open",
       "wish": "",
@@ -148,7 +148,7 @@
       "note": "アニメイト ウィンターフェア",
       "hidden": false,
       "created": "2026-12-16",
-      "updated": "2026-12-16"
+      "updated": "2026-12-19"
     },
     {
       "id": "mxovncedun7w2",
@@ -164,7 +164,7 @@
       "kind": "カード",
       "priority": "",
       "price": "",
-      "qty": 2,
+      "qty": 1,
       "method": "both",
       "status": "open",
       "wish": "",
@@ -172,7 +172,7 @@
       "note": "アニメイト ウィンターフェア",
       "hidden": false,
       "created": "2026-12-16",
-      "updated": "2026-12-16"
+      "updated": "2026-12-19"
     },
     {
       "id": "mxovmlhjb0ttd",
@@ -236,7 +236,7 @@
       "kind": "カード",
       "priority": "",
       "price": "",
-      "qty": 1,
+      "qty": 0,
       "method": "both",
       "status": "open",
       "wish": "",
@@ -244,7 +244,7 @@
       "note": "アニメイト ウィンターフェア\n白軍服",
       "hidden": false,
       "created": "2026-12-16",
-      "updated": "2026-12-16"
+      "updated": "2026-12-19"
     },
     {
       "id": "mxovjlv7nbytb",
@@ -284,7 +284,7 @@
       "kind": "カード",
       "priority": "",
       "price": "",
-      "qty": 1,
+      "qty": 0,
       "method": "both",
       "status": "open",
       "wish": "",
@@ -292,7 +292,7 @@
       "note": "アニメイト ウィンターフェア\n白軍服",
       "hidden": false,
       "created": "2026-12-16",
-      "updated": "2026-12-16"
+      "updated": "2026-12-19"
     },
     {
       "id": "mxovi0i32xi08",
@@ -332,7 +332,7 @@
       "kind": "カード",
       "priority": "",
       "price": "",
-      "qty": 1,
+      "qty": 0,
       "method": "both",
       "status": "open",
       "wish": "",
@@ -340,7 +340,7 @@
       "note": "アニメイト ウィンターフェア\n白軍服",
       "hidden": false,
       "created": "2026-12-16",
-      "updated": "2026-12-16"
+      "updated": "2026-12-19"
     },
     {
       "id": "mwtcu0oxl20fy",
@@ -4668,5 +4668,5 @@
       "updated": "2026-11-23"
     }
   ],
-  "updated": "2026-12-16"
+  "updated": "2026-12-19"
 }
