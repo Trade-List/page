@@ -1,9 +1,129 @@
 {
   "title": "取引リスト（@sell___oooo）",
-  "profile": "ご覧いただきありがとうございます。\n\n▼取引について\n・お声がけはDMまたはリプライでお願いします\n・必ず全ての提案に承諾できるとは限りません。ご了承ください\n・交換のみの記載は異種交換も可能です（金額差・レート差考慮いただけると助かります）\n\n▼譲渡について\n・金額が未記載のものは、ご提示ください\n・郵送の場合、送料もご負担いただきます\n\n▼優先度について\n・★1つのものは★3つを含むお声がけお願いいたします\n\n▼選択モードについて\n・対象のグッズを選択し、個数を選んでいただくと1枚の画像にまとまります。お声がけくださる時にご活用ください。\n（使わずスクショ等でも問題ございません）\n\n在庫は随時更新しています。",
+  "profile": "ご覧いただきありがとうございます。\n\n▼取引について\n・お声がけはDMまたはリプライでお願いします\n・必ず全ての提案に承諾できるとは限りません。ご了承ください\n・交換のみの記載は異種交換も可能です（金額差等、考慮いただけると大変助かります）\n\n▼譲渡について\n・金額が未記載のものは、ご提示ください\n・郵送の場合、送料もご負担いただきます\n\n▼優先度について\n・★1つのものは★3つを含むお声がけお願いいたします\n\n▼選択モードについて\n・対象のグッズを選択し、個数を選んでいただくと1枚の画像にまとまります。お声がけくださる時にご活用ください。\n（使わずスクショ等でも問題ございません）\n\n在庫は随時更新しています。",
   "theme": "brown",
   "admins": [],
   "items": [
+    {
+      "id": "my408sr287r2t",
+      "type": "give",
+      "image": "images/sell___oooo/my40c0bwb2hgc.jpg",
+      "name": "アニメイト特典 ポストカード",
+      "works": [
+        "グノーシア"
+      ],
+      "chars": [
+        "沙明"
+      ],
+      "kind": "カード",
+      "priority": "",
+      "price": 300,
+      "qty": 1,
+      "method": "both",
+      "status": "open",
+      "wish": "",
+      "release": "2026-12-12",
+      "note": "アニメイト ウィンターフェア\n購入特典ポストカード\n白軍服",
+      "hidden": false,
+      "created": "2026-12-26",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "my408ar5o345x",
+      "type": "give",
+      "image": "images/sell___oooo/my40c0rhop8yz.jpg",
+      "name": "アニメイト特典 ポストカード",
+      "works": [
+        "グノーシア"
+      ],
+      "chars": [
+        "レムナン"
+      ],
+      "kind": "カード",
+      "priority": "",
+      "price": 300,
+      "qty": 1,
+      "method": "both",
+      "status": "open",
+      "wish": "",
+      "release": "2026-12-12",
+      "note": "アニメイト ウィンターフェア\n購入特典ポストカード\n白軍服",
+      "hidden": false,
+      "created": "2026-12-26",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "my407zffdn248",
+      "type": "give",
+      "image": "images/sell___oooo/my40c1flwcn4t.jpg",
+      "name": "アニメイト特典 ポストカード",
+      "works": [
+        "グノーシア"
+      ],
+      "chars": [
+        "夕里子"
+      ],
+      "kind": "カード",
+      "priority": "",
+      "price": 300,
+      "qty": 1,
+      "method": "both",
+      "status": "open",
+      "wish": "",
+      "release": "2026-12-12",
+      "note": "アニメイト ウィンターフェア\n購入特典ポストカード\n白軍服",
+      "hidden": false,
+      "created": "2026-12-26",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "my406x7c2tpkx",
+      "type": "give",
+      "image": "images/sell___oooo/my40c1vqhfs2x.jpg",
+      "name": "アニメイト特典 ポストカード",
+      "works": [
+        "グノーシア"
+      ],
+      "chars": [
+        "ラキオ"
+      ],
+      "kind": "カード",
+      "priority": "",
+      "price": 300,
+      "qty": 1,
+      "method": "both",
+      "status": "open",
+      "wish": "",
+      "release": "2026-12-12",
+      "note": "アニメイト ウィンターフェア\n購入特典ポストカード\n白軍服",
+      "hidden": false,
+      "created": "2026-12-26",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "my404ps7kw4gc",
+      "type": "give",
+      "image": "images/sell___oooo/my40c2awdqnrm.jpg",
+      "name": "アニメイト特典 ポストカード",
+      "works": [
+        "グノーシア"
+      ],
+      "chars": [
+        "セツ"
+      ],
+      "kind": "カード",
+      "priority": "",
+      "price": 300,
+      "qty": 1,
+      "method": "both",
+      "status": "open",
+      "wish": "",
+      "release": "2026-12-12",
+      "note": "アニメイト ウィンターフェア\n購入特典ポストカード\n白軍服",
+      "hidden": false,
+      "created": "2026-12-26",
+      "updated": "2026-12-26"
+    },
     {
       "id": "my3zycmsbe5hq",
       "type": "give",
@@ -3594,8 +3714,8 @@
         "ジョナス"
       ],
       "kind": "アクリルスタンド",
-      "priority": "★☆☆",
-      "price": 800,
+      "priority": "★★☆",
+      "price": "",
       "qty": 1,
       "method": "exchange",
       "status": "open",
@@ -3604,7 +3724,7 @@
       "note": "",
       "hidden": false,
       "created": "2026-11-15",
-      "updated": "2026-11-23"
+      "updated": "2026-12-26"
     },
     {
       "id": "mwhgzhnc",
@@ -3931,7 +4051,7 @@
       ],
       "kind": "カード",
       "priority": "★★★",
-      "price": 700,
+      "price": 715,
       "qty": 1,
       "method": "both",
       "status": "open",
@@ -3940,7 +4060,7 @@
       "note": "渋谷PARCO グノーシア発売5周年記念ポップアップ\n\n無限回収しております",
       "hidden": false,
       "created": "2026-11-14",
-      "updated": "2026-11-23"
+      "updated": "2026-12-26"
     },
     {
       "id": "mwgrsbls",
