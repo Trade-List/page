@@ -5,6 +5,198 @@
   "admins": [],
   "items": [
     {
+      "id": "my3zycmsbe5hq",
+      "type": "give",
+      "image": "images/sell___oooo/my3zzebia9a1x.jpg",
+      "name": "コラボカフェ本舗 コースター",
+      "works": [
+        "グノーシア"
+      ],
+      "chars": [
+        "夕里子"
+      ],
+      "kind": "コースター",
+      "priority": "",
+      "price": "",
+      "qty": 1,
+      "method": "both",
+      "status": "open",
+      "wish": "",
+      "release": "2026-12-18",
+      "note": "コラボカフェ本舗 LOOP3\nドリンク特典 コースター 前半",
+      "hidden": false,
+      "created": "2026-12-26",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "my3zxg0ww4twz",
+      "type": "give",
+      "image": "images/sell___oooo/my3zzf9mtgqd0.jpg",
+      "name": "コラボカフェ本舗 コースター",
+      "works": [
+        "グノーシア"
+      ],
+      "chars": [
+        "シピ"
+      ],
+      "kind": "コースター",
+      "priority": "",
+      "price": "",
+      "qty": 1,
+      "method": "both",
+      "status": "open",
+      "wish": "",
+      "release": "2026-12-18",
+      "note": "コラボカフェ本舗 LOOP3\nドリンク特典 コースター 前半",
+      "hidden": false,
+      "created": "2026-12-26",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "my3zwsd4jryzi",
+      "type": "give",
+      "image": "images/sell___oooo/my3zzfos8dz8n.jpg",
+      "name": "コラボカフェ本舗 コースター",
+      "works": [
+        "グノーシア"
+      ],
+      "chars": [
+        "ジナ"
+      ],
+      "kind": "コースター",
+      "priority": "",
+      "price": "",
+      "qty": 1,
+      "method": "both",
+      "status": "open",
+      "wish": "",
+      "release": "2026-12-18",
+      "note": "コラボカフェ本舗 LOOP3\nドリンク特典 コースター 前半",
+      "hidden": false,
+      "created": "2026-12-26",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "my3zw5pfm96qm",
+      "type": "give",
+      "image": "images/sell___oooo/my3zzg4kxgf37.jpg",
+      "name": "コラボカフェ本舗 コースター",
+      "works": [
+        "グノーシア"
+      ],
+      "chars": [
+        "レムナン"
+      ],
+      "kind": "コースター",
+      "priority": "",
+      "price": "",
+      "qty": 1,
+      "method": "both",
+      "status": "open",
+      "wish": "",
+      "release": "2026-12-18",
+      "note": "コラボカフェ本舗 LOOP3\nドリンク特典 コースター 前半",
+      "hidden": false,
+      "created": "2026-12-26",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "my3zvhc5rxivp",
+      "type": "give",
+      "image": "images/sell___oooo/my3zzgj5s1cju.jpg",
+      "name": "コラボカフェ本舗 コースター",
+      "works": [
+        "グノーシア"
+      ],
+      "chars": [
+        "ラキオ"
+      ],
+      "kind": "コースター",
+      "priority": "",
+      "price": "",
+      "qty": 3,
+      "method": "both",
+      "status": "open",
+      "wish": "",
+      "release": "2026-12-18",
+      "note": "コラボカフェ本舗 LOOP3\nドリンク特典 コースター 前半",
+      "hidden": false,
+      "created": "2026-12-26",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "my3zugov5q4kj",
+      "type": "give",
+      "image": "images/sell___oooo/my3zzgxcx2hg9.jpg",
+      "name": "コラボカフェ本舗 コースター",
+      "works": [
+        "グノーシア"
+      ],
+      "chars": [
+        "ユーリ"
+      ],
+      "kind": "コースター",
+      "priority": "",
+      "price": "",
+      "qty": 3,
+      "method": "both",
+      "status": "open",
+      "wish": "",
+      "release": "2026-12-18",
+      "note": "コラボカフェ本舗 LOOP3\nドリンク特典 コースター 前半",
+      "hidden": false,
+      "created": "2026-12-26",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "my3ztds7jjep0",
+      "type": "give",
+      "image": "images/sell___oooo/my3zzhbkx2nml.jpg",
+      "name": "コラボカフェ本舗 チケット風カード",
+      "works": [
+        "グノーシア"
+      ],
+      "chars": [
+        "ラキオ"
+      ],
+      "kind": "カード",
+      "priority": "",
+      "price": "",
+      "qty": 1,
+      "method": "both",
+      "status": "open",
+      "wish": "",
+      "release": "2026-12-18",
+      "note": "コラボカフェ本舗 LOOP3\nフード・デザート特典 チケット風カード 前半",
+      "hidden": false,
+      "created": "2026-12-26",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": "my3zt004myrcj",
+      "type": "give",
+      "image": "images/sell___oooo/my3zzht7h9s7d.jpg",
+      "name": "コラボカフェ本舗 チケット風カード",
+      "works": [
+        "グノーシア"
+      ],
+      "chars": [
+        "ユーリ"
+      ],
+      "kind": "カード",
+      "priority": "",
+      "price": "",
+      "qty": 1,
+      "method": "both",
+      "status": "open",
+      "wish": "",
+      "release": "2026-12-18",
+      "note": "コラボカフェ本舗 LOOP3\nフード・デザート特典 チケット風カード 前半",
+      "hidden": false,
+      "created": "2026-12-26",
+      "updated": "2026-12-26"
+    },
+    {
       "id": "mxovyftuqudaz",
       "type": "want",
       "image": "images/sell___oooo/mxovzxricidy8.jpg",
@@ -116,7 +308,7 @@
       "kind": "カード",
       "priority": "",
       "price": "",
-      "qty": 1,
+      "qty": 0,
       "method": "both",
       "status": "open",
       "wish": "",
@@ -124,7 +316,7 @@
       "note": "アニメイト ウィンターフェア",
       "hidden": false,
       "created": "2026-12-16",
-      "updated": "2026-12-16"
+      "updated": "2026-12-26"
     },
     {
       "id": "mxovo2rei9uej",
@@ -164,7 +356,7 @@
       "kind": "カード",
       "priority": "",
       "price": "",
-      "qty": 1,
+      "qty": 0,
       "method": "both",
       "status": "open",
       "wish": "",
@@ -172,7 +364,7 @@
       "note": "アニメイト ウィンターフェア",
       "hidden": false,
       "created": "2026-12-16",
-      "updated": "2026-12-19"
+      "updated": "2026-12-26"
     },
     {
       "id": "mxovmlhjb0ttd",
@@ -4668,5 +4860,5 @@
       "updated": "2026-11-23"
     }
   ],
-  "updated": "2026-12-19"
+  "updated": "2026-12-26"
 }
